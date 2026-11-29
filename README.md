@@ -4,7 +4,7 @@ Analysis of German Google Play reviews for a product marketing case study
 # What German owners say about Meta's AI glasses
 
 Part of my product marketing case study on launching Meta Ray-Ban Display in Germany:
-[link to your case study page]
+[https://claude.ai/artifact/U4QTTucp8SZ5Hp7vpvoW4a]
 
 ## What I did
 - Collected 1,225 German Google Play reviews of the Meta AI app, the companion app all Meta glasses need
