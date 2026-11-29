@@ -3,8 +3,7 @@
 # What German owners say about Meta's AI glasses
 
 Part of my product marketing case study on launching Meta Ray-Ban Display in Germany:
-[Read the full case study]
-(aditi-kalyankar.github.io/meta-display.html)
+[Read the full case study](aditi-kalyankar.github.io/meta-display.html)
 
 ## What I did
 - Collected 1,225 German Google Play reviews of the Meta AI app, the companion app all Meta glasses need
